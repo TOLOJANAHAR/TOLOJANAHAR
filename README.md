@@ -6,7 +6,7 @@
 <br/>
 <div align="center"> 
     
- ⚡ Have any project ideas? **Let's get in touch!!**
+ Have any project ideas? **Let's get in touch!!**
 
  </div>
 
@@ -16,7 +16,7 @@
     <a href="https://natacha-tl.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-513a7a?style=for-the-badge&logo=netlify&logoColor=white" alt="portfolio"/></a>
 </p>
  <hr/>
-<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
+<h2 align="center">Languages-Frameworks-Tools </h2>
 
 <div align="center">
     <img src="https://skillicons.dev/icons?i=python,scikitlearn,opencv,tensorflow,html,css" /> <br>
